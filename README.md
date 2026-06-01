@@ -6,6 +6,8 @@ Base price starts from **$1.50 per 1,000 saved places on paid Apify plans**. Opt
 
 Use the hosted actor on Apify: [Google Maps Scraper](https://apify.com/x_guru/google-maps-scraper)
 
+![Google Maps search results for bike repair shops in Portland](https://api.apify.com/v2/key-value-stores/RgWfy9bTkPpSqNzrV/records/google-maps-bike-repair-portland.png?signature=1y7yXgMqYJwtRw8fVOV7s)
+
 ## What This Google Maps Scraper Does
 
 This actor collects structured Google Maps business data for lead generation, local SEO, market research, competitor analysis, CRM enrichment, directory building, and review monitoring.
